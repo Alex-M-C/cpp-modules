@@ -2,7 +2,7 @@
 #include <iostream>
 
 int main() {
-    try {
+	try {
 		Bureaucrat b = Bureaucrat("Juan", 99);
 		std::cout << b << std::endl;
 		b.incrementGrade(5);
@@ -15,5 +15,5 @@ int main() {
 	catch(const Bureaucrat::GradeTooLowException& gtl) {
 		std::cerr << gtl.what() << '\n';
 	}
-    return (0);
+	return (0);
 }
