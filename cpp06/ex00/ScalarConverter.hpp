@@ -5,7 +5,7 @@
 # include <iostream>
 # include <iomanip>
 # include <cmath>
-# include <limits>
+# include <climits>
 
 
 class ScalarConverter {
